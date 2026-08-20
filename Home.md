@@ -12,3 +12,5 @@ The features of this mod are categorized in three sections:
 ***
 
 ## Changelogs
+* [Update 1.6 "The Reborn Update"](https://github.com/SkulledKronos/Blue-Lobster-Expanded/wiki/Changelog-%E2%80%90-1.6)
+* [Update 1.6.1 "The Tenet Update"](https://github.com/SkulledKronos/Blue-Lobster-Expanded/wiki/Changelog-%E2%80%90-1.6.1)
