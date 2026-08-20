@@ -7,3 +7,8 @@ The features of this mod are categorized in three sections:
 * [**Blue Lobster's events**](https://github.com/SkulledKronos/Blue-Lobster-Expanded/wiki/Blue-Lobster's-Events): These are conditional events that can happen anytime, they are related to the Blue Lobster but may happen anytime the conditions are met.
 
 * **Blue Lobster's activatables**: These are events that must be called by the player either by interacting with things or pawns.
+
+
+***
+
+## Changelogs
