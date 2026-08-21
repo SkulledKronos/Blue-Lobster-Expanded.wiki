@@ -13,10 +13,9 @@ The features of this mod are categorized in three sections:
 ### Changelogs
 * [Update 1.6 _**The Reborn Update**_](https://github.com/SkulledKronos/Blue-Lobster-Expanded/wiki/Changelog-%E2%80%90-1.6)
 * [Update 1.6.1](https://github.com/SkulledKronos/Blue-Lobster-Expanded/wiki/Changelog-%E2%80%90-1.6.1)
+* [Update 1.6.2](https://github.com/SkulledKronos/Blue-Lobster-Expanded/wiki/Changelog-%E2%80%90-1.6.2)
 
 ### TBA Features
-
-[h1] TBA [/h1]
 
 * **Blue Lobster's Ideology integration.**
 Currently, the statue works without using Ideology.
