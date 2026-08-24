@@ -1,5 +1,5 @@
 ### BLi ‐ Animal Butcher
-**Type:**Utility
+**Type:** Utility
 The Blue Lobster butchers a wild animal apart, providing meat and hide for hauling. Colonists may gain a positive or negative thoughts from this.
 ***
 ### BLi ‐ Clone a Colonist
