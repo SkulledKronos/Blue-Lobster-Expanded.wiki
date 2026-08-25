@@ -1,3 +1,6 @@
+### Blue Lobster Main Menu
+Sometimes your Rimworld will start with a unique Blue Lobster Background
+***
 ### Boiled Blue Lobster
 If a Blue Lobster dies -or it's fresh body is- at 100 degrees celsius, it will become a tasty boiled meal.
 ***
